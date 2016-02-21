@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]]
+[[my internal link|https://www.facebook.com/ChalixtvCommunity/]]
