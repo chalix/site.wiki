@@ -1,1 +1,1 @@
-[[my internal link|https://www.facebook.com/ChalixtvCommunity/]]
+[[TV Chalix|https://www.facebook.com/ChalixtvCommunity/]]
