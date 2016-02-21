@@ -4,4 +4,4 @@ Como a internet está cada vez mais comercial  meu sistema não tem e nem quer r
 
 Aqui você terá acesso a mais de 18.000 canais de tv, filmes, animes, desenhos, rádios, jogos online, compra e venda de sistemas de informação, download de aplicativos e muito mais, acesse e confira em http://chalix.blogspot.com.br/ ou em http://www.chalix.com.br - Desativado em breve ativarei novamente.
 
-[Clique aqui para visualizar](http://adf.ly/1Wah28)]
+[Clique aqui para visualizar](http://adf.ly/1Wah28)
