@@ -1,1 +1,1 @@
-> [Canais da TV Chalix]> [Aqui(https://dl.dropboxusercontent.com/u/38883019/canais/images/Poster.png)](https://www.facebook.com/ChalixtvCommunity/)
+[[my internal link|internal-ref]]
