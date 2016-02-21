@@ -1,1 +1,1 @@
-[Canais da TV Chalix](https://dl.dropboxusercontent.com/u/38883019/canais/images/Poster.png)
+> [Canais da TV Chalix](https://dl.dropboxusercontent.com/u/38883019/canais/images/Poster.png)> [Aqui](https://www.facebook.com/ChalixtvCommunity/)
